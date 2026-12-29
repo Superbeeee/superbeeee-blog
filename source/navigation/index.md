@@ -8,6 +8,7 @@ description: 文章導覽：技術、跑步、跑鞋分類索引，是找文章�
 
 ## 技術
 
+- [回顧 2026 的開發歷程：從 Cursor 到 Claude Code 的這一年](/post/2026/12/dev-2026-retrospective/)
 - [和瀏覽器打招呼：來玩 Google 的神經網路計算 - MediaPipe](/post/2026/07/mediapipe-browser-presence-detection/)
 - [從 Vue 到 React：跨越框架的筆記](/post/2026/06/vue-to-react-migration-notes/)
 - [AI Native PM：從市場研究到工程交付的 Agentic Workflow](/post/2026/05/haoyuanshu-v2-pm-ai-workflow/)
